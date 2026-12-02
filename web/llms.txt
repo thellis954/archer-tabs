@@ -1,0 +1,30 @@
+# Archer
+
+> Archer is a free, open-source Chrome extension that replaces the new tab with one calm box: ask ChatGPT, Claude, or Perplexity, or type a URL and go there.
+
+Archer is a Manifest V3 Chrome extension — no account, no telemetry, GPL-3.0. Install from the Chrome Web Store or build from source. The marketing site and docs live at archertabs.app; source is on GitHub.
+
+- Chrome Web Store: https://chromewebstore.google.com/detail/hagjdfgpkcfefgkpkelhfbeklkijeoah
+- Source: https://github.com/thellis954/archer-tabs
+
+## Site pages
+
+- [AI on every new tab.](https://archertabs.app/): A free, open-source new tab for Chrome. One box: ask ChatGPT, Claude or Perplexity, or type a site and go straight there. No account, no tracking in the extension.
+- [A ChatGPT Atlas alternative for the new tab](https://archertabs.app/atlas-alternative): ChatGPT Atlas is retired. Archer is a free, open-source Chrome new tab with one box: ask ChatGPT, Claude or Perplexity, or type a site and go there. What it does, and what it does not.
+- [AI on the new tab: the options, side by side](https://archertabs.app/compare): A fair comparison of AI new tab options for Chrome: Archer, Chrome's own new tab, the retired ChatGPT Atlas, Perplexity Comet, and OpenAI's ChatGPT extensions. What each one does, where it runs, and what it costs.
+- [Privacy](https://archertabs.app/privacy): Archer has no server, no account, and no telemetry. What is stored, what leaves the device, and what each permission is for.
+
+## Docs and source
+
+- [README](https://github.com/thellis954/archer-tabs/blob/main/README.md): Project overview, install, features, and development commands.
+- [Privacy policy (source)](https://github.com/thellis954/archer-tabs/blob/main/docs/PRIVACY.md): Canonical privacy text; kept in sync with the hosted policy page.
+- [Chrome Web Store listing copy](https://github.com/thellis954/archer-tabs/blob/main/docs/STORE.md): Store description, screenshots notes, and listing assets guidance.
+- [GitHub releases](https://github.com/thellis954/archer-tabs/releases): Packaged extension versions and release notes.
+- [License (GPL-3.0)](https://github.com/thellis954/archer-tabs/blob/main/LICENSE): GNU General Public License v3.0.
+
+## Optional
+
+- [llms-full.txt](https://archertabs.app/llms-full.txt): This index plus full page text as Markdown for one-fetch ingestion.
+- [Roadmap](https://github.com/thellis954/archer-tabs/blob/main/docs/ROADMAP.md): Phased plan, constraints, and engineering notes.
+- [Brand guidelines](https://github.com/thellis954/archer-tabs/blob/main/docs/BRAND.md): Mark, palette, and voice for Archer.
+- [Atlas alternative](https://archertabs.app/atlas-alternative): For people looking for a ChatGPT Atlas–style new tab after Atlas was retired.
