@@ -65,6 +65,7 @@ There is nothing to build or install. To run it:
 | `npm run og` | Regenerates `web/assets/og.png`, the social card. |
 | `npm run icons` | Regenerates `extension/assets/icon-*.png` from the mark. |
 | `npm run store` | Regenerates the Web Store screenshots and promo tiles into `store/`. |
+| `npm run site` | Regenerates `web/llms.txt`, `llms-full.txt`, `robots.txt`, and `sitemap.xml` from `web/*.html`. **Run after any change under `web/` and commit the output.** |
 | `npm run live` | A **headed** Chromium on a real X display, photographed whole — browser chrome included. |
 | `npm run check` | lint + test — what CI runs. |
 
@@ -218,6 +219,12 @@ is restricted to the mark, focus, and hover.
 `web/` is the landing page plus `/privacy`, built the same way the extension is: native CSS, ES
 modules, no framework and no build step. `vercel.json` sets `outputDirectory: "web"`, so what is in
 that folder is what is served, and `cleanUrls` is why `privacy.html` answers at `/privacy`.
+
+**Site discovery files** (`llms.txt`, `llms-full.txt`, `robots.txt`, `sitemap.xml`) are generated
+by `tools/sitefiles.mjs` (`npm run site`). Lint fails with `run npm run site` when they drift.
+Per-page `lastmod` values live in `tools/sitefiles.manifest.json` and advance only when a page's
+content hash changes (not from git dates). The generator also keeps `softwareVersion` in
+`web/index.html` JSON-LD aligned with `extension/manifest.json`.
 
 **`vercel.json`'s CSP is load-bearing and `npm run lint` checks it.** It shipped `script-src 'none'`
 at one point, which would have left the live demos dead on the deployed site while every local

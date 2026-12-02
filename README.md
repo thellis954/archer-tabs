@@ -189,6 +189,7 @@ There's nothing to build. To run your working copy:
 | `npm run check` | `lint` + `test`, the same checks CI runs. |
 | `npm run e2e` | Drives a real Chromium with the extension loaded. Needs Playwright. |
 | `npm run shots` | Renders the new tab and settings page to `shots/` (also refreshes the site screenshots). |
+| `npm run site` | Regenerates `web/llms.txt`, `llms-full.txt`, `robots.txt`, and `sitemap.xml` from the HTML pages. Run after any `web/` edit and commit the output. |
 | `npm run icons` / `og` / `store` / `siteshots` / `live` | Regenerate icons, the social card, store assets, site renders, or photograph a headed browser. |
 
 Playwright-based commands need Playwright on the module path, e.g.:
@@ -214,8 +215,9 @@ readiness. Up next:
 Issues and pull requests are welcome.
 
 - Found a bug or have an idea? [Open an issue](https://github.com/thellis954/archer-tabs/issues).
-- Before a PR, run `npm run check`. For routing changes also run `npm run e2e`, and for UI changes
-  look at `npm run shots`.
+- Before a PR, run `npm run check`. For routing changes also run `npm run e2e`, for UI changes
+  look at `npm run shots`, and after any `web/` change run `npm run site` and commit the generated
+  files.
 - Read [`docs/ROADMAP.md`](docs/ROADMAP.md) before substantive changes. It records the constraints
   (Web Store policy, trademarks, permissions) the design works within.
 - New permissions should be optional and requested only by the feature that needs them, with a

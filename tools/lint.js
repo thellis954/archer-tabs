@@ -60,7 +60,13 @@ for (const name of readdirSync(join(ROOT, "extension/src"))) {
   }
 }
 
-const JS_FILES = [...SHIPPED_JS, "tools/lint.js", "tools/png.js", "tools/genicons.mjs"];
+const JS_FILES = [
+  ...SHIPPED_JS,
+  "tools/lint.js",
+  "tools/png.js",
+  "tools/genicons.mjs",
+  "tools/sitefiles.mjs",
+];
 
 for (const f of JS_FILES) {
   try {
@@ -406,6 +412,20 @@ if (existsSync(join(ROOT, "vercel.json"))) {
 
 if (existsSync(join(ROOT, "vercel.json")) && read("web/vercel.json") !== read("vercel.json")) {
   fail("web/vercel.json", "must be an exact copy of the root vercel.json (cp vercel.json web/vercel.json)");
+}
+
+// --- 13. site discovery files match generator --------------------------------
+// llms.txt, robots.txt, sitemap.xml, and the hash manifest are generated.
+// If web/*.html changes without `npm run site`, CI should fail loudly.
+
+try {
+  execFileSync(process.execPath, ["tools/sitefiles.mjs", "--check"], {
+    cwd: ROOT,
+    stdio: "pipe",
+  });
+} catch (e) {
+  const msg = e.stderr?.toString().trim() || e.message;
+  fail("web/", msg.includes("run npm run site") ? msg.split("\n").pop() : `site files stale — run npm run site\n${msg}`);
 }
 
 // --- report ------------------------------------------------------------------

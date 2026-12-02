@@ -1,0 +1,932 @@
+# Archer
+
+> Archer is a free, open-source Chrome extension that replaces the new tab with one calm box: ask ChatGPT, Claude, or Perplexity, or type a URL and go there.
+
+Archer is a Manifest V3 Chrome extension — no account, no telemetry, GPL-3.0. Install from the Chrome Web Store or build from source. The marketing site and docs live at archertabs.app; source is on GitHub.
+
+- Chrome Web Store: https://chromewebstore.google.com/detail/hagjdfgpkcfefgkpkelhfbeklkijeoah
+- Source: https://github.com/thellis954/archer-tabs
+
+## Site pages
+
+- [AI on every new tab.](https://archertabs.app/): A free, open-source new tab for Chrome. One box: ask ChatGPT, Claude or Perplexity, or type a site and go straight there. No account, no tracking in the extension.
+- [A ChatGPT Atlas alternative for the new tab](https://archertabs.app/atlas-alternative): ChatGPT Atlas is retired. Archer is a free, open-source Chrome new tab with one box: ask ChatGPT, Claude or Perplexity, or type a site and go there. What it does, and what it does not.
+- [AI on the new tab: the options, side by side](https://archertabs.app/compare): A fair comparison of AI new tab options for Chrome: Archer, Chrome's own new tab, the retired ChatGPT Atlas, Perplexity Comet, and OpenAI's ChatGPT extensions. What each one does, where it runs, and what it costs.
+- [Privacy](https://archertabs.app/privacy): Archer has no server, no account, and no telemetry. What is stored, what leaves the device, and what each permission is for.
+
+## Docs and source
+
+- [README](https://github.com/thellis954/archer-tabs/blob/main/README.md): Project overview, install, features, and development commands.
+- [Privacy policy (source)](https://github.com/thellis954/archer-tabs/blob/main/docs/PRIVACY.md): Canonical privacy text; kept in sync with the hosted policy page.
+- [Chrome Web Store listing copy](https://github.com/thellis954/archer-tabs/blob/main/docs/STORE.md): Store description, screenshots notes, and listing assets guidance.
+- [GitHub releases](https://github.com/thellis954/archer-tabs/releases): Packaged extension versions and release notes.
+- [License (GPL-3.0)](https://github.com/thellis954/archer-tabs/blob/main/LICENSE): GNU General Public License v3.0.
+
+## Optional
+
+- [llms-full.txt](https://archertabs.app/llms-full.txt): This index plus full page text as Markdown for one-fetch ingestion.
+- [Roadmap](https://github.com/thellis954/archer-tabs/blob/main/docs/ROADMAP.md): Phased plan, constraints, and engineering notes.
+- [Brand guidelines](https://github.com/thellis954/archer-tabs/blob/main/docs/BRAND.md): Mark, palette, and voice for Archer.
+- [Atlas alternative](https://archertabs.app/atlas-alternative): For people looking for a ChatGPT Atlas–style new tab after Atlas was retired.
+
+---
+
+## A ChatGPT Atlas alternative for the new tab
+
+URL: https://archertabs.app/atlas-alternative
+
+After Atlas
+
+    
+# A ChatGPT Atlas alternative for the new tab
+
+    Written 2026-10-28. Archer 1.11.0.
+
+  
+
+  
+    **ChatGPT Atlas has been retired.** OpenAI announced on July 9, 2026 that it was winding down its Atlas browser, and its help center gave August 9, 2026 as the date Atlas would stop working.
+
+    Archer is a free, open-source Chrome extension that keeps one part of Atlas alive: a new tab with a single box where you can ask a question or type a site, and it works out which you meant. It runs in the Chrome you already use. It is not a browser, and it is not made by OpenAI.
+
+  
+
+  
+    
+## What Atlas users tend to miss
+
+    Atlas launched on macOS in October 2025 as a browser with ChatGPT built in. In OpenAI's words, its new tab page let you ["ask a question or enter a URL"](https://openai.com/index/introducing-chatgpt-atlas/) from the same place. That one habit is the hardest to give up: open a tab, type, press Enter, and not think about whether it was a search, a question or an address.
+
+    Atlas also had a ChatGPT sidebar that could read the page you were on, optional browser memories, and an agent mode that could click around sites for you. OpenAI says those ideas are moving into ChatGPT's own desktop app and a ChatGPT extension for Chrome ([TechCrunch](https://techcrunch.com/2026/07/09/openai-is-shutting-down-atlas-but-its-ai-browser-ambitions-are-still-growing/)). Archer does not try to replace any of that.
+
+  
+
+  
+    
+## What Archer does
+
+    
+      
+        One box for questions and sites
+        
+          Type youtube.com and you land on YouTube. Type
+          explain the offside rule and it goes to the AI you picked.
+          The decision uses the real list of top-level domains, the way the
+          address bar does, and only web addresses are ever opened.
+        
+      
+      
+        Your choice of destination
+        
+          Send questions to ChatGPT, Claude or Perplexity, where they open with
+          the question already typed. Or send them to Google or whatever search
+          engine Chrome is set to use. One click on the buttons above the box
+          switches it.
+        
+      
+      
+        Answers on the page, if you want them
+        
+          Add your own OpenAI API key and short answers stream onto the new tab
+          itself, billed to your OpenAI account. You pick the model and can set a
+          daily budget. This is optional; without a key everything else works.
+        
+      
+      
+        The rest of a good new tab
+        
+          Saved prompts you bring back with a slash, recent ChatGPT and Claude
+          conversations under the box (if you turn that on), favourites, a clock
+          and a weather card.
+        
+      
+    
+  
+
+  
+    
+## What Archer does not do
+
+    
+      
+        It does not read the pages you visit
+        
+          There is no sidebar that chats about the current page. Archer has no
+          content scripts and no access to the sites you browse, on purpose.
+        
+      
+      
+        No agent, no browser memories
+        
+          Archer will not click through sites for you, and it does not build a
+          memory of your browsing.
+        
+      
+      
+        No chatbot of its own
+        
+          Questions go to the service you chose, and you use that service's own
+          account and plan there. Archer has no account and no server.
+        
+      
+      
+        Not in the Chrome Web Store yet
+        
+          For now you install it by hand, which takes a few minutes, and updates
+          are manual too. The steps are below.
+        
+      
+    
+  
+
+  
+    
+## Side by side
+
+    Atlas is described as it was when it was available. For Perplexity Comet and OpenAI's ChatGPT extensions too, see the [full comparison](/compare).
+
+    
+      
+        
+          |  | Chrome's own new tab | ChatGPT Atlas | Archer |
+
+        
+        
+          | Available today | Yes | No, retired in 2026 | Yes |
+
+          | Where it runs | Chrome | Its own browser, on macOS | Chrome on the desktop, as an extension |
+
+          | Send a question to ChatGPT, Claude or Perplexity | No | ChatGPT, built in | Yes, any of the three, or answers on the page with your own OpenAI key |
+
+          | Type a site and go straight there | Yes | Yes | Yes |
+
+          | Chat about the page you are on | No | Yes, in a sidebar | No |
+
+          | Agent that acts on websites | No | Yes, as a preview | No |
+
+          | Cost and licence | Free | Free to download | Free, GPL-3.0 |
+
+        
+      
+    
+  
+
+  
+    
+## Install it in one click
+
+    Archer is free on the Chrome Web Store. Add it, open a new tab, done.
+
+    
+      Add to Chrome
+      Compare the options
+    
+
+    
+### Install from source (developer install)
+
+    Prefer to load the code yourself? Download [archer-v1.11.0.zip](https://github.com/thellis954/archer-tabs/releases/latest) and load it unpacked. Chrome does not auto-update extensions installed this way.
+
+    
+      - ### Download it Get **archer-v1.11.0.zip** from the [latest release](https://github.com/thellis954/archer-tabs/releases/latest) and unzip it somewhere you will keep it, like your Documents folder.
+
+      - ### Open Chrome's extensions page Type chrome://extensions into the address bar and press Enter. Turn on **Developer mode** with the switch in the top right corner.
+
+      - ### Add the folder Click **Load unpacked** and choose the folder you unzipped: the one with **manifest.json** directly inside it.
+
+      - ### Open a new tab That is it. Nothing to sign in to.
+
+    
+  
+
+  
+    
+## Questions
+
+    
+      
+        Is Archer made by OpenAI, or a continuation of Atlas?
+        
+          No. Archer is an independent open-source project. It is not affiliated
+          with or endorsed by OpenAI, and it does not use any Atlas code.
+        
+      
+      
+        Does it bring back my Atlas bookmarks or history?
+        
+          No. Archer has nothing to do with Atlas data. If you exported your
+          bookmarks from Atlas, OpenAI's
+          retirement article
+          explains how to import them into Chrome.
+        
+      
+      
+        Do I need a ChatGPT account or an API key?
+        
+          Not for Archer. Questions open on chatgpt.com, claude.ai or
+          perplexity.ai, which work the way they always do, signed in or not.
+          An OpenAI API key is only needed for answers on the page.
+        
+      
+      
+        Is it free?
+        
+          Yes. Archer is free and open source under the GPL-3.0. If you use your
+          own OpenAI key, OpenAI bills you for that usage directly.
+        
+      
+      
+        What does it collect?
+        
+          The extension has no server, no analytics and no telemetry. Your
+          settings and prompts stay in your browser. The
+          privacy policy lists exactly what leaves the
+          device and when.
+        
+      
+      
+        Does it work on Windows?
+        
+          Atlas only ever shipped for macOS. Archer is a Chrome extension, so it
+          runs in desktop Chrome rather than on a particular operating system.
+        
+      
+      
+        Does it work in other browsers?
+        
+          It is built and tested for desktop Chrome. Other Chromium browsers are
+          not tested.
+        
+      
+    
+  
+
+  
+    
+## Keep an eye on it
+
+    If Archer is useful to you, a star on GitHub helps other people find it. Watch the project for new releases, including when it reaches the Chrome Web Store. Bugs and ideas are welcome as issues.
+
+    
+      Star on GitHub
+      See it in action
+    
+    Sources: [Introducing ChatGPT Atlas](https://openai.com/index/introducing-chatgpt-atlas/) (OpenAI, October 21, 2025); [ChatGPT Atlas retirement](https://help.openai.com/en/articles/20001371-chatgpt-atlas-retirement) (OpenAI Help Center); [TechCrunch, July 9, 2026](https://techcrunch.com/2026/07/09/openai-is-shutting-down-atlas-but-its-ai-browser-ambitions-are-still-growing/). ChatGPT and ChatGPT Atlas are OpenAI products, named here only to describe what Archer is an alternative to.
+
+## AI on the new tab: the options, side by side
+
+URL: https://archertabs.app/compare
+
+Compare
+
+    
+# AI on the new tab: the options, side by side
+
+    Checked 2026-10-28. Archer 1.11.0.
+
+  
+
+  
+    There are a few ways to get AI into the place you start browsing. Some are whole browsers, some live in Chrome's address bar or side panel, and some, like Archer, replace the new tab page. They do different jobs, and the right one depends on what you want help with.
+
+    This page describes each one from its maker's own pages. Archer is ours, so we have tried hard to be fair to the others, and to say plainly what Archer does not do.
+
+  
+
+  
+    
+## At a glance
+
+    
+      
+        
+          | Option | What it is | Where it runs | Cost |
+
+        
+        
+          | Archer | A new tab page for Chrome: one box to ask ChatGPT, Claude or Perplexity, search, or type a site | Desktop Chrome, as an extension | Free, open source (GPL-3.0) |
+
+          | Chrome's own new tab | Google search box and shortcuts, with an AI Mode button where Google has rolled it out | Chrome | Free |
+
+          | ChatGPT Atlas | OpenAI's browser with ChatGPT built in. **Retired in 2026** | macOS only, while it was available | Was free to download |
+
+          | Perplexity Comet | Perplexity's AI browser, with an assistant that works across your tabs | Its own browser: Mac, Windows, iOS, Android | Free to download; paid Perplexity plans available |
+
+          | ChatGPT extension for Chrome | OpenAI's extension: ChatGPT in a side panel that can read and act on your tabs | Chrome and other Chromium browsers | Free to install; uses your ChatGPT account |
+
+          | ChatGPT search extension | OpenAI's extension that makes ChatGPT search Chrome's default search engine | Chrome's address bar | Free to install; needs a chatgpt.com login |
+
+        
+      
+    
+  
+
+  
+    
+## What each one does
+
+    For the products that are still available. Atlas has [its own section](#atlas) below.
+
+    
+      
+        
+          |  | Archer | Chrome new tab | Comet | ChatGPT extension | ChatGPT search extension |
+
+        
+        
+          | Keep using the Chrome you have | Yes | Yes | No, it is a separate browser | Yes | Yes |
+
+          | Ask a question from the new tab | Yes | Yes, to Google, or AI Mode where available | Yes, in Comet's own new tab | Not from the new tab; from the side panel | From the address bar, which is on every tab |
+
+          | Which AI answers | Your pick: ChatGPT, Claude or Perplexity, or your search engine | Google | Perplexity | ChatGPT | ChatGPT search |
+
+          | Type a site and go there from the same box | Yes | Yes | Yes | Not applicable | Yes, it is the address bar |
+
+          | Chat about the page you are on | No | Gemini in Chrome does this, where available | Yes | Yes | No |
+
+          | Agent that acts on websites for you | No | Gemini in Chrome's auto browse, for some paid Google AI plans in the US | Yes | Yes | No |
+
+          | Needs an account | No | No; some AI features need a Google sign-in | Not stated on Perplexity's Comet page | Yes, a ChatGPT account | Yes, logged in to chatgpt.com |
+
+          | Can read the sites you browse | No, by design | Gemini in Chrome uses your tab when you ask it | Yes, that is how its assistant works | Yes, with permission prompts | No |
+
+        
+      
+    
+    "Can read the sites you browse" is not a score. Reading the page is what makes a sidebar or an agent useful. Archer leaves it out because its job is the new tab, and a new tab does not need it.
+
+  
+
+  
+    
+## Which one fits
+
+    
+      
+        Archer, if you want the Atlas-style new tab in Chrome
+        
+          One box on every new tab: type a site and go, or ask a question and
+          it opens in ChatGPT, Claude or Perplexity with the question already
+          typed. Switch between them with the buttons above the box. Saved
+          prompts, favourites and recent conversations sit underneath. No
+          account, and the extension has no server and no analytics. It is not
+          in the Chrome Web Store yet, so you install it by hand.
+          More on Archer as an Atlas alternative.
+        
+      
+      
+        Chrome's own new tab, if Google is all you need
+        
+          Nothing to install. Google's help center says the new tab has an
+          AI Mode button
+          beside the search box, which is still rolling out and may not be
+          available to you yet. For questions about the page you are on,
+          Google offers
+          Gemini in Chrome,
+          also rolling out; its
+          auto browse
+          agent is for eligible Google AI Pro and Ultra subscribers in the US.
+        
+      
+      
+        Perplexity Comet, if you want a whole AI browser
+        
+          Comet is a full browser built around Perplexity's assistant, which can
+          take on tasks across your tabs. Perplexity made it
+          free to download
+          in October 2025, and it is
+          available for Mac, Windows, iOS and Android.
+          Moving to it means moving browsers, which is a bigger change than
+          adding an extension.
+        
+      
+      
+        OpenAI's ChatGPT extension, if you want ChatGPT beside every page
+        
+          OpenAI's
+          ChatGPT extension
+          puts ChatGPT in a side panel that can summarize and answer questions
+          about your tabs and carry out browser tasks with your permission.
+          This is where OpenAI moved the Atlas sidebar and agent ideas, along
+          with the ChatGPT desktop app
+          (TechCrunch).
+          It does not change your new tab, so it can be used alongside Archer.
+        
+      
+      
+        OpenAI's ChatGPT search extension, if you want ChatGPT in the address bar
+        
+          The
+          ChatGPT search extension
+          makes ChatGPT search Chrome's default search engine, so whatever you
+          type in the address bar goes to ChatGPT. You need to be logged in to
+          chatgpt.com, and typing !g before a query sends it to
+          Google instead. It replaces your search engine for everything; Archer
+          leaves your search engine alone and lets you choose per question.
+        
+      
+    
+  
+
+  
+    
+## What about ChatGPT Atlas?
+
+    OpenAI [launched Atlas](https://openai.com/index/introducing-chatgpt-atlas/) on macOS on October 21, 2025, as "a new web browser built with ChatGPT at its core". Its new tab let you "ask a question or enter a URL", and it had an Ask ChatGPT sidebar, optional browser memories, and an agent mode in preview for paid plans.
+
+    On July 9, 2026 OpenAI announced it was shutting Atlas down and moving its browsing features into the ChatGPT desktop app and a ChatGPT extension for Chrome ([TechCrunch](https://techcrunch.com/2026/07/09/openai-is-shutting-down-atlas-but-its-ai-browser-ambitions-are-still-growing/)). OpenAI's help center gave August 9, 2026 as the date Atlas would stop working, and now says Atlas ["has been retired and no longer receives updates"](https://help.openai.com/en/articles/20001371-chatgpt-atlas-retirement).
+
+    If what you miss is the new tab, that is what Archer is for. Read [Archer as a ChatGPT Atlas alternative](/atlas-alternative) for what carries over and what does not.
+
+  
+
+  
+    
+## Try Archer
+
+    Archer is free on the Chrome Web Store. Add it in one click, or download the zip and load it unpacked if you prefer to install from source.
+
+    
+      Add to Chrome
+      Download archer-v1.11.0.zip
+      Install steps
+    
+    Chrome Web Store: [Archer — AI new tab](https://chromewebstore.google.com/detail/archer-ai-new-tab/hagjdfgpkcfefgkpkelhfbeklkijeoah).
+
+  
+
+  
+    
+## Questions
+
+    
+      
+        Which of these is closest to the ChatGPT Atlas new tab?
+        
+          For the new tab alone (one box where you ask a question or type a
+          site), Archer is the closest in Chrome. For Atlas's other features,
+          the sidebar that reads the page and the agent that acts on websites,
+          OpenAI points people to its ChatGPT extension for Chrome and the
+          ChatGPT desktop app.
+        
+      
+      
+        Can I use more than one of these at once?
+        
+          Mostly, yes. Archer only replaces the new tab page, so it can sit next
+          to OpenAI's ChatGPT extension for Chrome or Gemini in Chrome. Chrome
+          allows one extension to control the new tab, so Archer and another new
+          tab extension cannot both be active. Comet is a separate browser, so
+          it does not mix with Chrome extensions installed in Chrome.
+        
+      
+      
+        Is Archer free?
+        
+          Yes. Archer is free and open source under the GPL-3.0, with no
+          account. The optional answers on the page use your own OpenAI API
+          key, and OpenAI bills you for that usage directly.
+        
+      
+      
+        Does Archer work on Windows?
+        
+          Archer is a Chrome extension, so it runs in desktop Chrome rather than
+          on a particular operating system. ChatGPT Atlas only ever shipped for
+          macOS.
+        
+      
+      
+        Is this comparison sponsored or affiliated with any of these companies?
+        
+          No. Archer is an independent open-source project and is not
+          affiliated with OpenAI, Google, Anthropic or Perplexity. Every claim
+          about another product links to that company's own page or to
+          reporting about it, checked on 2026-10-28.
+        
+      
+    
+  
+
+  
+    
+## Sources
+
+    [Introducing ChatGPT Atlas](https://openai.com/index/introducing-chatgpt-atlas/) (OpenAI, October 21, 2025); [ChatGPT Atlas retirement](https://help.openai.com/en/articles/20001371-chatgpt-atlas-retirement) (OpenAI Help Center); [TechCrunch, July 9, 2026](https://techcrunch.com/2026/07/09/openai-is-shutting-down-atlas-but-its-ai-browser-ambitions-are-still-growing/); [Comet](https://www.perplexity.ai/comet) and [Comet is now available to everyone](https://www.perplexity.ai/hub/blog/comet-is-now-available-to-everyone-worldwide) (Perplexity, October 2, 2025); [Use AI Mode in Chrome](https://support.google.com/chrome/answer/16704170) and [Use Gemini in Chrome](https://support.google.com/chrome/answer/16283624) (Google Chrome Help); [auto browse](https://support.google.com/gemini/answer/16821166) (Gemini Apps Help); [ChatGPT](https://chromewebstore.google.com/detail/chatgpt/hehggadaopoacecdllhhajmbjkdcmajg) and [ChatGPT search](https://chromewebstore.google.com/detail/chatgpt-search/ejcfepkfckglbgocfkanmcdngdijcgld) (Chrome Web Store listings by OpenAI); [Browser extension](https://learn.chatgpt.com/docs/chrome-extension) (ChatGPT Learn). Products change; if something here is out of date, [tell us](https://github.com/thellis954/archer-tabs/issues). ChatGPT, Atlas, Chrome, Gemini, Claude, Perplexity and Comet are trademarks of their owners, named here only to describe them.
+
+## AI on every new tab.
+
+URL: https://archertabs.app/
+
+Free for Chrome
+
+      
+# AI on every new tab.
+
+      Ask ChatGPT anything, jump straight to any site, and build a new tab that actually works how you think.
+
+      
+        Add to Chrome
+        What it does
+      
+    
+
+    
+      
+        
+          
+          Archer
+
+          Send questions to
+          
+            ChatGPT
+            Claude
+            Perplexity
+            My usual search
+            Answer right here
+            Search only
+          
+        
+
+        
+          Ask a question or type a website
+          
+            
+            
+              
+            
+          
+        
+
+        Go ahead, type in it. This one is live.
+
+        
+          - explain the offside rule like I am five
+
+          - youtube.com
+
+          - ideas for a 10 minute presentation
+
+        
+      
+      Switch the destination and watch the box change with it.
+
+    
+  
+
+  
+  
+    
+      
+## One box, and it keeps up with you.
+
+      Everything below happens in the same place you already type. Scroll through and watch the box change.
+
+    
+
+    
+
+      
+        
+          You type
+          explain the offside rule like I am five
+
+          
+
+          Asks ChatGPT Straight into ChatGPT, question already written.
+
+        
+      
+
+      
+        - ### Ask anything, from the tab you already opened No going to a site first, no clicking into a chat box. Type the question where you were already typing and hit Enter.
+
+        - ### Or skip the AI entirely Type a site and you land on it. Archer works out which one you meant without you flagging it, so the same box does both jobs all day.
+
+        - ### Save the prompts you keep retyping Write a good one once, give it a name, and a slash brings it back. Leave blanks in it and Tab jumps between them, so the same prompt works for a different topic every time.
+
+        - ### Or get the answer without leaving For the quick ones, the answer can appear right on the new tab and you carry on. Nothing opens, nothing to close.
+
+      
+    
+  
+
+  
+  
+    
+      
+## Then make the page yours.
+
+      Your shortcuts, your weather, your AI, your saved prompts. Set it up once and every tab you open starts there.
+
+    
+
+    
+      Your shortcuts, in colour The sites you actually open, as tiles that pick their own colour from the name. Your prompt library Every prompt worth keeping, named, with blanks you Tab through. Type a slash to find one. Weather and the time Type your town once. A clock, the date and today's forecast, without a widget store. What you ask about Archer keeps a private tally of your own prompts and shows you the patterns. Pick up where you left off Recent chats sit under the box with the question that started them. Pin the good ones. Take it with you Export everything you have asked as Markdown and drop it straight into your notes. ## Bring your own AI. Archer has no chatbot of its own and is not trying to sell you one. Point it at whatever you already use.
+
+    
+
+    
+      
+        
+### ChatGPT, Claude or Perplexity
+
+        Pick one and every question opens there, already typed out and waiting for you to send. The buttons sit right above the box, so switching mid thought takes one click. Hold Shift or Command as you press Enter to override it for a single line.
+
+        Most people start here
+
+      
+
+      
+        ### Answers on the page Plug in your own OpenAI key and replies stream onto the new tab itself. Pick the model, set a daily budget, and hand off to a full conversation whenever one gets interesting.
+
+      
+
+      
+        
+### Google still works
+
+        Send questions to your normal search engine instead. Nothing else changes.
+
+      
+
+      
+        
+### Nothing to sign up for
+
+        No Archer account, no key required. Install it and it works.
+
+      
+
+      
+        
+### Built for the keyboard
+
+        Arrow keys walk the rows, slash opens your prompts, Tab fills the blanks.
+
+      
+
+      
+        
+### It stays yours
+
+        The extension has no ads, no tracking and no telemetry. Your prompts and settings live in your browser and nowhere else. [The details](/privacy).
+
+      
+    
+  
+
+  
+  
+    
+      
+## One click.
+
+      Archer is free on the Chrome Web Store. Add it, open a new tab, and you are done. Chrome keeps it up to date.
+
+      
+        Add to Chrome
+      
+    
+
+    
+### Install from source (developer install)
+
+    Prefer to run the code straight from GitHub? Load it unpacked instead. Chrome does not auto-update extensions installed this way.
+
+    
+      - ### Download it Get **archer-v1.11.0.zip** from the [latest release](https://github.com/thellis954/archer-tabs/releases/latest) and unzip it somewhere you will remember, like your Documents folder.
+
+      - ### Open Chrome's extensions page Type chrome://extensions into the address bar and press Enter. Turn on **Developer mode** with the switch in the top right corner.
+
+      - ### Add the folder Click **Load unpacked** and choose the folder you unzipped: the one with **manifest.json** directly inside it.
+
+      - ### Open a new tab That is it. Nothing to sign in to, nothing to set up.
+
+    
+
+    
+      Archer is open source under GPL-3.0. Star the project to follow new releases.
+
+      
+        Go to the project page
+
+## Privacy
+
+URL: https://archertabs.app/privacy
+
+# Privacy
+
+    Last updated 2026-11-10. Applies to the Archer Chrome extension, every version.
+
+    This page is published at [archertabs.app/privacy](https://archertabs.app/privacy) (`web/privacy.html`), which is the policy URL on the Chrome Web Store listing. The canonical text lives in `docs/PRIVACY.md`; change the two together.
+
+  
+
+  
+    **Archer has no server.** There is no account, no sign-in, no analytics, no telemetry, no crash reporting and no advertising. Nothing you do in Archer is sent to the people who make it, because there is nowhere for it to go. No such service was ever built.
+
+    Everything Archer remembers is in your own browser's extension storage, on the device you are using. Uninstalling the extension deletes all of it.
+
+  
+
+  
+    
+## What is stored, and where
+
+    All of this lives in `chrome.storage.local`: your browser, your machine. None of it syncs, and none of it leaves the device except where the next section says so.
+
+    
+      
+        
+          | What | Why | Kept until |
+
+        
+        
+          | Your chosen destination (Auto, Default engine, Google, ChatGPT, Claude, Perplexity or Answer here) | So a new tab opens the way you left it | You change it |
+
+          | Where questions go when Archer can't answer them itself, and whether you have answered the first-run question | So the first new tab asks once, and never again | You change it |
+
+          | Prompts you launch from the new tab | To offer them back as rows, and to label a conversation with the prompt that started it | The most recent 200. "Clear prompt history" in settings erases them |
+
+          | Pinned and dismissed rows | So the list stays the way you arranged it | You unpin, or dismiss again |
+
+          | Saved prompts | The `/slash` library | You delete them |
+
+          | Favourites | The tiles under the search box | You remove them |
+
+          | Your OpenAI API key, model and budget | To answer on the page, billed to your own OpenAI account | You clear it in settings |
+
+          | Weather place and last reading | To draw the weather card without refetching every tab | You turn weather off |
+
+          | Whether you dismissed the default-engine hint | So it stays dismissed | Reinstall |
+
+        
+      
+    
+
+    **Archer never reads the contents of pages you visit.** It has no content scripts and no host permissions on any site you browse.
+
+  
+
+  
+    
+## What leaves the device
+
+    Only these, and only for the features you switch on.
+
+    
+      
+        Your search terms, to your own default search engine
+        
+          In Auto and Default engine modes, Archer calls Chrome's own
+          chrome.search API. Chrome sends the query to whatever
+          engine you have set as default. Archer does not choose the
+          engine, does not see the response, and has no search provider of its
+          own.
+        
+      
+      
+        Your prompt, to the site you picked
+        
+          Choosing Google, ChatGPT, Claude or Perplexity navigates the tab to that site
+          with your prompt in the address, exactly as if you had typed it there.
+          Their privacy policies apply from that point, as they would anyway.
+        
+      
+      
+        Files you attach, with your prompt
+        
+          If you attach a file, the text Archer extracts from it goes with that one
+          prompt: trimmed to fit the address for a hand-off to a site, or in full to
+          OpenAI for "Answer here". Images are sent only with "Answer here".
+          Attachments are held in memory for the next send and are never stored.
+        
+      
+      
+        Nothing, for Chrome's built-in AI
+        
+          If your Chrome has its built-in AI model, "Answer here" can use it
+          without a key. The model runs on your device: your prompt and
+          attachments are handed to Chrome's own LanguageModel API
+          and are not sent anywhere by Archer. The first use may make Chrome
+          download the model, which is Chrome's download from Google, not a
+          request carrying your prompt.
+          Chrome's built-in AI.
+        
+      
+      
+        Your prompt and your API key, to OpenAI
+        
+          Only if you have entered a key and chosen "Answer here". The request
+          goes from your browser straight to api.openai.com. It is
+          not proxied, mirrored or logged anywhere else, and the key is never
+          transmitted to anyone but OpenAI.
+          OpenAI's privacy policy.
+        
+      
+      
+        A place name and its coordinates, to Open-Meteo
+        
+          Only if you have set a place for the weather card. Archer sends the
+          place name you typed to look up its coordinates, then the coordinates
+          to get a forecast. Nothing identifying you is sent, and
+          your browser is never asked for its location: Archer
+          does not request the geolocation permission at all.
+          Open-Meteo's privacy policy.
+        
+      
+    
+
+    That is the complete list.
+
+    Archer's use of information received from Chrome APIs adheres to the Chrome Web Store User Data Policy, including the Limited Use requirements.
+
+  
+
+  
+    
+## Permissions, and what each is for
+
+    Archer asks for two permissions when you install it. It also runs a small background script, which does nothing but record, when it is first installed, that the new tab should ask where questions go.
+
+    
+      
+        search
+        
+          To hand a query to your default search engine through Chrome's own
+          API. This is also what the Chrome Web Store requires of a new tab
+          page, so that your choice of search provider is respected rather than
+          replaced.
+        
+      
+      
+        storage
+        Somewhere to keep the settings in the table above.
+      
+    
+
+    **Everything else is optional and off until you turn it on.** Chrome asks at the moment you enable the feature, and Archer's settings page lists all of them with an on/off switch.
+
+    
+      
+        
+          | Permission | Enabled by | Used for |
+
+        
+        
+          | `history` | "Show your recent conversations" | Finding ChatGPT (`chatgpt.com`, `chat.openai.com`) and Claude (`claude.ai`) conversation addresses from the last 30 days so they can be rows. Every other history entry is discarded before it is read |
+
+          | `topSites` | "Show top sites" in the plus menu | The sites you visit most, as rows |
+
+          | `sessions` and `tabs` | "Show recently closed tabs" in the plus menu | Reopening a tab you closed. Chrome will not reveal a closed tab's title without `tabs`, which is why this one asks for more |
+
+          | `clipboardRead` | "Paste" in the plus menu | Reading the clipboard at the moment you choose Paste, and at no other time |
+
+          | `favicon` | Adding a favourite | Reading the icon Chrome already cached for that site, so a favourite shows its own icon rather than its initials. This reads a local store — **no request is made to the site** |
+
+          | `api.openai.com` | Saving an API key | Streaming an answer onto the page |
+
+          | `api.open-meteo.com`, `geocoding-api.open-meteo.com` | Saving a weather place | The weather card |
+
+        
+      
+    
+
+    Revoking any of them in Archer's settings turns off the feature and nothing else.
+
+  
+
+  
+    
+## This website
+
+    archertabs.app (the website, not the extension) measures visits to its home page and its `/atlas-alternative` and `/compare` pages with two tools. Vercel Web Analytics is cookieless: it records aggregate, anonymous data only (the page, the referrer, country, browser, operating system and device type), and a visit is told apart only by a hash made from the request that is discarded after 24 hours.
+
+    Those pages also use Google Analytics. It sets first-party cookies (named `_ga` and `_ga_ `) to tell returning visitors apart, and sends Google your page views, the referrer, your browser and device details and an approximate location derived from your IP address. Google does not log or store IP addresses for Google Analytics. We use it only to see how many people visit and where they come from; we do not use it for advertising and have not enabled Google signals or ad personalisation. You can block it with any content blocker or Google's [opt-out add-on](https://tools.google.com/dlpage/gaoptout), and clear the cookies at any time. This privacy page loads no scripts at all.
+
+    None of this is connected to the extension. The extension sends nothing to us, and installing it adds nothing to these numbers. [Vercel's Web Analytics privacy notes](https://vercel.com/docs/analytics/privacy-policy) and [how Google uses data from sites that use its services](https://policies.google.com/technologies/partner-sites).
+
+  
+
+  
+    
+## Children
+
+    Archer is not directed at children and collects nothing from anyone.
+
+  
+
+  
+    
+## Changes
+
+    Material changes will be noted here and in the extension's release notes, with the date at the top of this page updated. The source is public: every claim above is checkable at [github.com/thellis954/archer-tabs](https://github.com/thellis954/archer-tabs).
+
+  
+
+  
+    
+## Contact
+
+    Open an issue at [github.com/thellis954/archer-tabs/issues](https://github.com/thellis954/archer-tabs/issues).

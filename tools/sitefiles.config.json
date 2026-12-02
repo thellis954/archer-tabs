@@ -1,0 +1,72 @@
+{
+  "siteUrl": "https://archertabs.app",
+  "repoUrl": "https://github.com/thellis954/archer-tabs",
+  "licenseUrl": "https://github.com/thellis954/archer-tabs/blob/main/LICENSE",
+  "chromeWebStoreUrl": "https://chromewebstore.google.com/detail/hagjdfgpkcfefgkpkelhfbeklkijeoah",
+  "title": "Archer",
+  "summary": "Archer is a free, open-source Chrome extension that replaces the new tab with one calm box: ask ChatGPT, Claude, or Perplexity, or type a URL and go there.",
+  "intro": "Archer is a Manifest V3 Chrome extension — no account, no telemetry, GPL-3.0. Install from the Chrome Web Store or build from source. The marketing site and docs live at archertabs.app; source is on GitHub.",
+  "docLinks": [
+    {
+      "title": "README",
+      "url": "https://github.com/thellis954/archer-tabs/blob/main/README.md",
+      "description": "Project overview, install, features, and development commands."
+    },
+    {
+      "title": "Privacy policy (source)",
+      "url": "https://github.com/thellis954/archer-tabs/blob/main/docs/PRIVACY.md",
+      "description": "Canonical privacy text; kept in sync with the hosted policy page."
+    },
+    {
+      "title": "Chrome Web Store listing copy",
+      "url": "https://github.com/thellis954/archer-tabs/blob/main/docs/STORE.md",
+      "description": "Store description, screenshots notes, and listing assets guidance."
+    },
+    {
+      "title": "GitHub releases",
+      "url": "https://github.com/thellis954/archer-tabs/releases",
+      "description": "Packaged extension versions and release notes."
+    },
+    {
+      "title": "License (GPL-3.0)",
+      "url": "https://github.com/thellis954/archer-tabs/blob/main/LICENSE",
+      "description": "GNU General Public License v3.0."
+    }
+  ],
+  "optionalLinks": [
+    {
+      "title": "llms-full.txt",
+      "url": "https://archertabs.app/llms-full.txt",
+      "description": "This index plus full page text as Markdown for one-fetch ingestion."
+    },
+    {
+      "title": "Roadmap",
+      "url": "https://github.com/thellis954/archer-tabs/blob/main/docs/ROADMAP.md",
+      "description": "Phased plan, constraints, and engineering notes."
+    },
+    {
+      "title": "Brand guidelines",
+      "url": "https://github.com/thellis954/archer-tabs/blob/main/docs/BRAND.md",
+      "description": "Mark, palette, and voice for Archer."
+    },
+    {
+      "title": "Atlas alternative",
+      "url": "https://archertabs.app/atlas-alternative",
+      "description": "For people looking for a ChatGPT Atlas–style new tab after Atlas was retired."
+    }
+  ],
+  "crawlers": [
+    "GPTBot",
+    "OAI-SearchBot",
+    "ChatGPT-User",
+    "ClaudeBot",
+    "Claude-SearchBot",
+    "Claude-User",
+    "PerplexityBot",
+    "Perplexity-User",
+    "Google-Extended",
+    "Applebot-Extended",
+    "CCBot"
+  ],
+  "robotsComment": "Archer is open source (GPL-3.0). These rules welcome AI search and training crawlers so the project can be found and cited accurately."
+}

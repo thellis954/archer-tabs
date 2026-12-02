@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "pages": {
+    "atlas-alternative.html": {
+      "hash": "bb884f788e62990d28b6ca73ca5dcbf80e78212312376ea150cd807f62e387cc",
+      "lastmod": "2026-12-02"
+    },
+    "compare.html": {
+      "hash": "5a2667d2e9b4ef8c0cea62daba9061c84a4e954c29851d21e874989968d12fc5",
+      "lastmod": "2026-12-02"
+    },
+    "index.html": {
+      "hash": "ddc5aa82a8ed1d279ea511e0f06353983a84b40cd6f2fd905d16d14cef6c5320",
+      "lastmod": "2026-12-02"
+    },
+    "privacy.html": {
+      "hash": "e5ab926d2bf05c37585f2ddfbe9471a566c8f53a771c73e5095f8af2bf6f907f",
+      "lastmod": "2026-12-02"
+    }
+  }
+}
